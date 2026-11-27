@@ -1,8 +1,8 @@
 # THE WORLD IN ONE DAY — Thursday 26 November 2026
 
-[![Rank](https://make.fun/bounty/news-image-20261126/rank/akbare12/news-26-b264-numbers)](https://make.fun/bounty/news-image-20261126)
-[![Reward](https://make.fun/bounty/news-image-20261126/reward/akbare12/news-26-b264-numbers)](https://make.fun/bounty/news-image-20261126)
-[![Entry](https://make.fun/bounty/news-image-20261126/entry/akbare12/news-26-b264-numbers)](https://make.fun/bounty/news-image-20261126)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b264-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b264-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A one-image newspaper front page summing up the world on **Thursday 26 November 2026** — 36 stories (3 heroes + 10 cards + 23 ALSO), Trio B heroes, six big numbers, a dotted world map with numbered pins, and a red-bordered DATE CHECK of stories that did *not* happen on 26 Nov.
 
